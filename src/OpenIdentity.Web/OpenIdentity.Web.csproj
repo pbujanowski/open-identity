@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>14.0</LangVersion>
+    <UserSecretsId>894b764a-7457-4f2a-874d-0d7d7ee41046</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+      <TreatAsUsed>true</TreatAsUsed>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" />
+    <PackageReference Include="FluentValidation.AspNetCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OpenIdentity.Application\OpenIdentity.Application.csproj" />
+    <ProjectReference Include="..\OpenIdentity.Infrastructure\OpenIdentity.Infrastructure.csproj" />
+    <ProjectReference Include="..\OpenIdentity.Infrastructure.Migrations.Sqlite\OpenIdentity.Infrastructure.Migrations.Sqlite.csproj" />
+  </ItemGroup>
+</Project>
